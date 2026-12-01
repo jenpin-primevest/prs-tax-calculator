@@ -1,0 +1,31 @@
+/** Header/footer text for the stand-in shell (the real app has its own). */
+export default {
+  en: {
+    "nav.home": "Home",
+    "nav.savings": "Retirement Savings",
+    "nav.drawdown": "Retirement Drawdown",
+    "nav.tax": "Tax Savings",
+    "nav.login": "Login/Top Up",
+    "nav.enrol": "Online Enrolment",
+    "lang.label": "Language",
+    "ftr.disc": "DISCLAIMER:",
+    "ftr.body": "The contents contained in this website are for general illustrations. Users should therefore consider whether the contents on our website are applicable to their own situation, having regards to their objectives, financial situation and needs. The user should seek personal advice from their PRS Consultant for their own personal situations or circumstances. The contents in this website were prepared in good faith and the Private Pension Administrator Malaysia (PPA) expressly disclaims and accepts no liability whatsoever as to the accuracy, relevance, completeness or correctness of the information and opinion. The contents contained shall not be disseminated, reproduced or used either in part or in total without the prior approval from PPA.",
+    "ftr.copy": "Copyright © {y} Private Pension Administrator Malaysia [Registration No. 201201023964 (1008454-W)]. All Rights Reserved.",
+    "ftr.terms": "Terms of Use",
+    "ftr.privacy": "Privacy Statement",
+  },
+  bm: {
+    "nav.home": "Laman Utama",
+    "nav.savings": "Simpanan Persaraan",
+    "nav.drawdown": "Pengeluaran Persaraan",
+    "nav.tax": "Penjimatan Cukai",
+    "nav.login": "Log Masuk/Tambah Nilai",
+    "nav.enrol": "Pendaftaran Online",
+    "lang.label": "Bahasa",
+    "ftr.disc": "PENAFIAN:",
+    "ftr.body": "Kandungan di laman web ini disediakan untuk tujuan gambaran am sahaja. Pengguna dinasihatkan untuk mempertimbangkan kesesuaian maklumat tersebut dengan situasi, objektif, kedudukan kewangan, dan keperluan peribadi masing-masing. Pengguna juga disarankan untuk mendapatkan nasihat profesional daripada Perunding PRS sebelum membuat sebarang keputusan. Segala kandungan di portal ini disediakan berasaskan maklumat sedia ada yang dipercayai sahih. Private Pension Administrator Malaysia (PPA) secara nyata menafikan sebarang liabiliti terhadap ketepatan, perkaitan, kelengkapan, atau kesahihan maklumat serta pandangan yang dinyatakan. Kandungan ini tidak dibenarkan untuk disebar luas, diterbitkan semula, atau digunakan secara sebahagian mahupun keseluruhan tanpa kelulusan bertulis terlebih dahulu daripada PPA.",
+    "ftr.copy": "Hak Cipta © {y} Private Pension Administrator Malaysia [No. Pendaftaran 201201023964 (1008454-W)]. Hak Cipta Terpelihara.",
+    "ftr.terms": "Terma Penggunaan",
+    "ftr.privacy": "Penyata Privasi",
+  },
+};
