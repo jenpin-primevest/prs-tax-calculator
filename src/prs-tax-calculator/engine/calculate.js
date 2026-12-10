@@ -6,7 +6,7 @@ import { itemValue, reliefIndex, reliefTotals } from "./reliefs.js";
 
 /**
  * @param {object} inputs  { income, reliefsOn, ded, kids, house }
- * @param {object} rules   an LHDN ruleset (rules/ya2025)
+ * @param {object} rules   an LHDN ruleset (see rules/)
  */
 export function calculate(inputs, rules) {
   const { taxSchedule, prsRelief } = rules;

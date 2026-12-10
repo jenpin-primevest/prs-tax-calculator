@@ -10,6 +10,6 @@ import "./styles/prs-tax-calculator.css";
 
 export { default } from "./PrsTaxCalculator.jsx";
 export { default as PrsTaxCalculator } from "./PrsTaxCalculator.jsx";
-export { CURRENT_RULES, YA2025, YA2026 } from "./rules/index.js";
+export { CURRENT_RULES } from "./rules/index.js";
 export { calculate, reliefTotals, taxCharged } from "./engine/index.js";
 export { DEFAULT_LINKS, DEFAULT_STORAGE_KEY } from "./config.js";

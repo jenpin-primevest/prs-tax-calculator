@@ -1,8 +1,7 @@
 /**
  * LHDN ruleset — Year of Assessment 2026.
- * Everything the calculator needs to know about LHDN for this year lives in this folder.
- * To support a new year, copy this folder (e.g. ya2026/), update the data, and point
- * rules/index.js at it. The engine and UI do not change.
+ * Everything the calculator needs to know about LHDN for this year lives in this folder:
+ * tax schedule, relief limits and relief wording. The engine and UI read only this object.
  */
 import taxSchedule from "./taxSchedule.js";
 import { PRS_RELIEF, pools, children, housingBands, groups } from "./reliefs.js";
@@ -17,7 +16,7 @@ export default Object.freeze({
       en: "https://www.hasil.gov.my/en/individu/pelepasan-cukai/?isStampsSite=false&lang=en&refererUrl=https%3A%2F%2Fwww.hasil.gov.my%2Fen%2Findividu%2Fpelepasan-cukai%2F",
       bm: "https://www.hasil.gov.my/individu/pelepasan-cukai/?isStampsSite=false&lang=ms&refererUrl=https%3A%2F%2Fwww.hasil.gov.my%2Findividu%2Fpelepasan-cukai%2F",
     },
-    taxSchedule: "LHDN Kalkulator Cukai Tahun Taksiran 2025 (rates unchanged for YA 2026)",
+    taxSchedule: "LHDN Kalkulator Cukai Tahun Taksiran 2025 (same rates for YA 2026)",
   },
   taxSchedule,
   prsRelief: PRS_RELIEF,

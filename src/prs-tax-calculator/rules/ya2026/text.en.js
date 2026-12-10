@@ -39,7 +39,7 @@ export default {
   "h.sports": "Sports equipment, gym memberships, sports facility fees and competition registration fees.",
   // Row 11
   "d.breast": "Purchase of breastfeeding equipment for own use for a child aged 2 years and below (Deduction allowed once in every TWO (2) years of assessment)",
-  // Row 23 (new in YA 2026)
+  // Row 23
   "d.tourism": "Entrance fees to tourist attractions and arts and cultural programmes",
   "h.tourism": "(Year of assessment 2026 only)",
   // Row 12

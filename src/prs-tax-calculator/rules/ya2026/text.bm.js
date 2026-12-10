@@ -39,7 +39,7 @@ export default {
   "h.sports": "Peralatan sukan, fi keahlian gymnasium, fi fasiliti sukan dan fi pendaftaran pertandingan.",
   // Row 11
   "d.breast": "Pembelian peralatan penyusuan ibu untuk kegunaan diri sendiri bagi anak berumur 2 tahun dan ke bawah (Potongan dibenarkan sekali dalam setiap DUA (2) tahun taksiran)",
-  // Row 23 (baharu TT 2026)
+  // Row 23
   "d.tourism": "Fi masuk ke tempat tarikan pelancongan dan program seni dan budaya",
   "h.tourism": "(Tahun taksiran 2026 sahaja)",
   // Row 12

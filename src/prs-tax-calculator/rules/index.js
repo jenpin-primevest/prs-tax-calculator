@@ -1,4 +1,5 @@
-/** The LHDN ruleset the calculator uses by default. Switch years here. */
+/**
+ * The LHDN ruleset the calculator uses. Each year of assessment has its own folder;
+ * to move to a new year, add rules/ya<year>/ and point this export at it.
+ */
 export { default as CURRENT_RULES } from "./ya2026/index.js";
-export { default as YA2025 } from "./ya2025/index.js";
-export { default as YA2026 } from "./ya2026/index.js";

@@ -303,8 +303,7 @@
   .prs-calc, .prs-calc *, .prs-calc *::before, .prs-calc *::after { animation: none !important; transition: none !important; }
 }
 
-/* LHDN row 17 heading and row 22 "or" divider */
-.prs-calc .cat-intro { margin: 0; white-space: pre-line; }
+/* Housing loan price bands: "or" divider */
 .prs-calc .seg-or { justify-self: center; font-size: .72rem; font-weight: 600; color: var(--muted); }
 
 /* Rows with sub-limits (LHDN rows 2, 5, 6) */

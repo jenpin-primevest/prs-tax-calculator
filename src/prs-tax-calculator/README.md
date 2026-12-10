@@ -52,12 +52,12 @@ prs-tax-calculator/
 ├── config.js                 defaults: links, storage key, income slider and presets
 ├── rules/                    ★ LHDN rules — data only, one folder per year of assessment
 │   ├── index.js              which year is current
-│   └── ya2025/
+│   └── ya2026/
 │       ├── taxSchedule.js    tax bands and rebates
 │       ├── reliefs.js        reliefs: limits, sub-limits, claim types, grouping
-│       ├── text.en.js        LHDN relief wording (English), word for word
-│       ├── text.bm.js        LHDN relief wording (BM), word for word
-│       └── source/           LHDN page snapshot (CSV/MD) the tests check against
+│       ├── text.en.js        relief wording (English)
+│       ├── text.bm.js        relief wording (BM)
+│       └── source/           relief table (CSV) the tests check limits against
 ├── engine/                   pure calculation (no React): tax, reliefs, calculate, estimates
 ├── i18n/                     interface text (not LHDN wording) + translator
 ├── state/                    input model, safe load/save, useCalculatorState hook
@@ -73,11 +73,11 @@ prs-tax-calculator/
 
 ## Updating for a new year of assessment
 
-1. Copy `rules/ya2025/` to `rules/ya2026/`.
-2. Replace `source/` with a fresh extract of the LHDN Tax Relief table for that year.
+1. Copy `rules/ya2026/` to `rules/ya<year>/` and update its `id` and `yearOfAssessment`.
+2. Replace `source/` with that year's LHDN Tax Relief table, named `relief-ya<year>.csv`.
 3. Update `reliefs.js`, `taxSchedule.js` and `text.*.js` to match.
 4. Point `rules/index.js` at the new folder.
-5. Run `npm test`. The rules tests fail on any limit, claim type or wording that doesn't match the LHDN snapshot.
+5. Run `npm test`. The rules tests fail on any limit or claim type that doesn't match the table.
 
 The engine and the UI don't need changes, unless LHDN adds a new *kind* of claim. In that case, add a field component in `components/reliefs/fields.jsx` and register it in `FIELD_BY_TYPE`.
 

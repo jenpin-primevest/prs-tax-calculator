@@ -34,7 +34,6 @@ export function ReliefGroup({ group, total, open, onToggle }) {
         <span className="cat-chev"><Icon name="chevron" /></span>
       </summary>
       <div className="cat-body">
-        {group.intro && <p className="f-label cat-intro">{t(group.intro)}</p>}
         <GroupItems group={group} />
       </div>
     </details>
