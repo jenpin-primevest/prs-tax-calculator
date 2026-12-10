@@ -21,7 +21,6 @@ describe.each([["YA 2025", YA2025], ["YA 2026", YA2026]])("%s", (_, rules) => {
     ...items.filter((it) => !["children", "housing"].includes(it.type)).map((it) => "d." + it.id),
     ...items.flatMap((it) => it.subs ?? []).map((sb) => "d." + sb.id),
     ...items.filter((it) => it.estimate).map((it) => "rl.auto." + it.estimate),
-    ...["new", "updated"].map((kind) => "rl.badge." + kind),
     ...rules.reliefs.children.map((c) => "k." + c.id),
     ...rules.reliefs.housingBands.map((b) => "hs." + b.id),
   ];

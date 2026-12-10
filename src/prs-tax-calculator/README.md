@@ -76,9 +76,8 @@ prs-tax-calculator/
 1. Copy `rules/ya2025/` to `rules/ya2026/`.
 2. Replace `source/` with a fresh extract of the LHDN Tax Relief table for that year.
 3. Update `reliefs.js`, `taxSchedule.js` and `text.*.js` to match.
-4. Mark reliefs (or sub-items) that changed from the previous year with `badge: "updated"`, and new ones with `badge: "new"`. They show a "Updated {year}" / "New {year}" pill on that relief only. Remove the previous year's badges.
-5. Point `rules/index.js` at the new folder.
-6. Run `npm test`. The rules tests fail on any limit, claim type or wording that doesn't match the LHDN snapshot.
+4. Point `rules/index.js` at the new folder.
+5. Run `npm test`. The rules tests fail on any limit, claim type or wording that doesn't match the LHDN snapshot.
 
 The engine and the UI don't need changes, unless LHDN adds a new *kind* of claim. In that case, add a field component in `components/reliefs/fields.jsx` and register it in `FIELD_BY_TYPE`.
 

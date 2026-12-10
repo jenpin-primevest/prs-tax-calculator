@@ -1,6 +1,6 @@
 /**
  * Income tax schedule and rebates for a resident individual — Year of Assessment 2026.
- * Unchanged from YA 2025 (Budget 2026 did not change resident rates or rebates).
+ * Same rates and rebates as YA 2025.
  * Source: LHDN "Kalkulator Cukai Tahun Taksiran 2025" (rates table and rebate cells D1–D2).
  * The LHDN Tax Relief page does not cover rates or rebates.
  */

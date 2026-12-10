@@ -6,7 +6,7 @@
 export default {
   // Page heading
   "hero.title": "Kalkulator Penjimatan Cukai PRS",
-  "hero.sub": "Bayar cukai lebih rendah apabila anda melabur sehingga RM{prs} dalam PRS setiap tahun. Semak jumlah anda dalam beberapa saat.",
+  "hero.sub": "Simpanan PRS anda disertakan dengan manfaat cukai. Kira potensi penjimatan anda dalam beberapa saat.",
   // Income
   "in.title": "Pendapatan anda",
   "in.income": "Jumlah Pendapatan Tahunan",
@@ -24,8 +24,6 @@ export default {
   "rl.auto.epf": "Guna 11% pendapatan saya",
   "rl.auto.socso": "Kira untuk saya",
   "rl.lhdn": "Lihat senarai pelepasan cukai LHDN",
-  "rl.badge.new": "Baharu {ya}",
-  "rl.badge.updated": "Dikemas kini {ya}",
   // Relief groups
   "g.metaAuto": "Untuk semua",
   "g.meta": "{n} dimasukkan",

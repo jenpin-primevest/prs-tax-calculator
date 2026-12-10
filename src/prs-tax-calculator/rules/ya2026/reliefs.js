@@ -1,7 +1,6 @@
 /**
- * Individual tax reliefs — Year of Assessment 2026 (PROVISIONAL).
- * Source: LHDN YA 2025 table + Budget 2026 changes reported by CIMB (snapshot in ./source/relief-ya2026.csv;
- * see ./source/README.md). Replace with LHDN's YA 2026 table once published.
+ * Individual tax reliefs — Year of Assessment 2026.
+ * Source: LHDN Tax Relief table with the YA 2026 relief changes (./source/relief-ya2026.csv).
  *
  * Data only — no logic. How each claim works:
  *   fixed    given to everyone (no input)                         e.g. row 1
@@ -12,7 +11,6 @@
  *   housing  choose a price band, enter interest up to its limit  row 22 ("Relief Limit")
  * `pool` links rows that share one limit (rows 6–8 each show "10,000 (Restricted)").
  * `groups` is display grouping only; it does not affect any limit.
- * `badge` ("new" | "updated") marks a relief or sub-item that changed from the previous year; it is shown as a pill.
  */
 export const PRS_RELIEF = 3000;                     // row 18
 
@@ -43,32 +41,32 @@ export const groups = [
       { id: "parents.1", cap: 8000 }, { id: "parents.2", cap: 1000 }] },
     { id: "equip", row: "3", type: "amount", cap: 6000 },
     { id: "med6", row: "6", type: "multi", cap: 10000, pool: "medical", subs: [
-      { id: "med6.1", cap: 10000 }, { id: "med6.2", cap: 10000 }, { id: "med6.3", cap: 1000, badge: "updated" }, { id: "med6.4", cap: 1000 }] },
+      { id: "med6.1", cap: 10000 }, { id: "med6.2", cap: 10000 }, { id: "med6.3", cap: 1000 }, { id: "med6.4", cap: 1000 }] },
     { id: "med7", row: "7", type: "amount", cap: 1000, pool: "medical" },
-    { id: "med8", row: "8", type: "amount", cap: 10000, pool: "medical", badge: "updated" },
+    { id: "med8", row: "8", type: "amount", cap: 10000, pool: "medical" },
   ] },
   { id: "lifestyle", items: [
     { id: "lifestyle", row: "9", type: "amount", cap: 2500 },
     { id: "sports", row: "10", type: "amount", cap: 1000 },
     { id: "breast", row: "11", type: "amount", cap: 1000 },
-    { id: "tourism", row: "23", type: "amount", cap: 1000, badge: "new" },
+    { id: "tourism", row: "23", type: "amount", cap: 1000 },
   ] },
   { id: "family", items: [
-    { id: "childcare", row: "12", type: "amount", cap: 3000, badge: "updated" },
+    { id: "childcare", row: "12", type: "amount", cap: 3000 },
     { id: "sspn", row: "13", type: "amount", cap: 8000 },
     { id: "spouse", row: "14", type: "amount", cap: 4000 },
     { id: "spouseDis", row: "15", type: "check", amount: 6000 },
     { id: "kids", row: "16", type: "children" },
   ] },
-  { id: "epf", intro: "r17.head", items: [
+  { id: "epf", items: [
     { id: "epf", row: "17 (1)", type: "amount", cap: 4000, estimate: "epf" },
-    { id: "life", row: "17 (2)", type: "amount", cap: 3000, badge: "updated" },
+    { id: "life", row: "17 (2)", type: "amount", cap: 3000 },
     { id: "prs", row: "18", type: "amount", cap: PRS_RELIEF, preset: PRS_RELIEF, isPrs: true },
     { id: "eduMedIns", row: "19", type: "amount", cap: 4000 },
     { id: "socso", row: "20", type: "amount", cap: 350, estimate: "socso" },
   ] },
   { id: "home", items: [
     { id: "house", row: "22", type: "housing" },
-    { id: "ev", row: "21", type: "amount", cap: 2500, badge: "updated" },
+    { id: "ev", row: "21", type: "amount", cap: 2500 },
   ] },
 ];

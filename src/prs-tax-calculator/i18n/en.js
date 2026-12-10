@@ -6,7 +6,7 @@
 export default {
   // Page heading
   "hero.title": "PRS Tax Savings Calculator",
-  "hero.sub": "Pay less tax when you invest up to RM{prs} in PRS every year. Check your number in seconds.",
+  "hero.sub": "Your PRS savings comes with a tax benefit. Calculate your potential savings in seconds.",
   // Income
   "in.title": "Your income",
   "in.income": "Annual Total Income",
@@ -24,8 +24,6 @@ export default {
   "rl.auto.epf": "Use 11% of my income",
   "rl.auto.socso": "Work it out for me",
   "rl.lhdn": "View LHDN tax relief list",
-  "rl.badge.new": "New {ya}",
-  "rl.badge.updated": "Updated {ya}",
   // Relief groups
   "g.metaAuto": "Applies to everyone",
   "g.meta": "{n} added",

@@ -10,7 +10,6 @@ import { MAX_CHILDREN_PER_ROW } from "../../config.js";
 import { Icon } from "../ui/Icon.jsx";
 import { MoneyInput } from "../ui/MoneyInput.jsx";
 import { Disclosure } from "../ui/Disclosure.jsx";
-import { Badge } from "../ui/Badge.jsx";
 
 /** LHDN notes: single lines show as-is; multi-line lists go behind "See details". */
 function LhdnNote({ text }) {
@@ -37,7 +36,7 @@ function AmountField({ item }) {
   return (
     <div className="field">
       <div className="f-head">
-        <label className="f-label" htmlFor={domId("d-" + item.id)}><Badge kind={item.badge} />{t("d." + item.id)}</label>
+        <label className="f-label" htmlFor={domId("d-" + item.id)}>{t("d." + item.id)}</label>
         <span className="f-cap">{t("rl.max", { v: fmt(item.cap) })}</span>
       </div>
       <MoneyInput
@@ -63,7 +62,7 @@ function CheckField({ item }) {
     <label className="toggle-tile">
       <input type="checkbox" checked={!!state.ded[item.id]} onChange={(e) => update((s) => { s.ded[item.id] = e.target.checked; })} />
       <span className="tt-check"><Icon name="check" size={12} /></span>
-      <span className="tt-text"><Badge kind={item.badge} />{t("d." + item.id)}</span>
+      <span className="tt-text">{t("d." + item.id)}</span>
       <span className="tt-amt">{rm(item.amount)}</span>
     </label>
   );
@@ -75,13 +74,13 @@ function MultiField({ item }) {
   return (
     <div className="wide multi">
       <div className="f-head">
-        <span className="f-label"><Badge kind={item.badge} />{t("d." + item.id)}</span>
+        <span className="f-label">{t("d." + item.id)}</span>
         <span className="f-cap">{t("rl.max", { v: fmt(item.cap) })}</span>
       </div>
       {item.subs.map((sb) => (
         <div className="sub-field" key={sb.id}>
           <div className="f-head">
-            <label className="sub-text" htmlFor={domId("d-" + sb.id)}><Badge kind={sb.badge} />{t("d." + sb.id)}</label>
+            <label className="sub-text" htmlFor={domId("d-" + sb.id)}>{t("d." + sb.id)}</label>
             <span className="f-cap">{t("rl.max", { v: fmt(sb.cap) })}</span>
           </div>
           <MoneyInput
@@ -95,12 +94,12 @@ function MultiField({ item }) {
 }
 
 /** Child rows: a count per row × the row's amount. */
-function ChildrenField({ item }) {
+function ChildrenField() {
   const { t, rules, state, update } = useCalculator();
   const step = (id, d) => update((s) => { s.kids[id] = Math.max(0, Math.min(MAX_CHILDREN_PER_ROW, s.kids[id] + d)); });
   return (
     <div className="wide">
-      <div className="f-head"><span className="f-label"><Badge kind={item.badge} />{t("d.kids")}</span></div>
+      <div className="f-head"><span className="f-label">{t("d.kids")}</span></div>
       <div className="kids-list">
         {rules.reliefs.children.map(({ id, amount }) => {
           const [first, ...rest] = t("k." + id).split("\n");
@@ -127,13 +126,13 @@ function ChildrenField({ item }) {
 }
 
 /** Housing loan interest: choose a price band, enter interest up to its limit. */
-function HousingField({ item }) {
+function HousingField() {
   const { t, rules, state, update } = useCalculator();
   const { housingCap } = reliefIndex(rules);
   const cap = housingCap[state.house.band];
   return (
     <div className="wide">
-      <div className="f-head"><label className="f-label" htmlFor={domId("houseAmt")}><Badge kind={item.badge} />{t("d.house")}</label></div>
+      <div className="f-head"><label className="f-label" htmlFor={domId("houseAmt")}>{t("d.house")}</label></div>
       <p className="f-foot">{t("h.house")}</p>
       <span className="sub-label">{t("hs.limit")}</span>
       <div className="seg2">

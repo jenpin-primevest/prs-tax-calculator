@@ -314,8 +314,3 @@
 
 /* Calculator disclaimer (PPA's general disclaimer stays in the host footer) */
 .prs-calc .calc-disclaimer { margin: 1.5rem 0 0; font-size: .75rem; color: var(--muted); line-height: 1.6; }
-
-/* "New 2026" / "Updated 2026" pill on reliefs that changed from the previous year (ruleset `badge`) */
-.prs-calc .ya-pill { display: inline-block; margin-right: .4rem; padding: .05rem .45rem; border-radius: 999px; font-size: .625rem; font-weight: 700; letter-spacing: .02em; line-height: 1.5; white-space: nowrap; vertical-align: .1em; }
-.prs-calc .ya-pill--new { color: var(--save); background: var(--save-soft); }
-.prs-calc .ya-pill--updated { color: var(--brand); background: var(--brand-soft); }
