@@ -100,12 +100,10 @@ describe(`relief table, YA ${rules.yearOfAssessment}`, () => {
 });
 
 describe("relief labels", () => {
-  // Each field shows its limit in an "up to RM…" tag, so labels don't repeat it; these two state a sub-limit.
-  const statesSubLimit = ["d.parents.2", "d.eduFees.3"];
-
+  // Each field shows its limit in an "up to RM…" / "Had: RM…" tag, so labels don't repeat it.
   it.each(["en", "bm"])("don't repeat the limit (%s)", (lang) => {
     const repeated = Object.entries(rules.text[lang])
-      .filter(([key, text]) => !statesSubLimit.includes(key) && /Restricted to RM|Terhad RM/.test(text));
+      .filter(([, text]) => /Restricted to RM|Terhad RM/.test(text));
     expect(repeated.map(([key]) => key)).toEqual([]);
   });
 });

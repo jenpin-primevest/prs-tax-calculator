@@ -66,9 +66,13 @@ button { font: inherit; }
 .mobile-menu.is-open { display: grid; }
 .mobile-menu .row { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: .5rem; }
 .mobile-menu .lang-toggle { grid-column: 1 / -1; justify-self: start; }
-@media (min-width: 1024px) {
-  .nav, .header-actions { display: flex; }
+/* Full nav from 1280px, with tighter spacing so the longer BM labels fit on one row */
+@media (min-width: 1280px) {
+  .nav, .header-actions { display: flex; gap: .25rem; }
   .menu-btn, .mobile-menu.is-open { display: none; }
+  .header-row { gap: .5rem; }
+  .nav-pill { padding: .625rem .5rem; }
+  .header-actions .btn-sm { padding: .6rem .8rem; white-space: nowrap; }
 }
 
 /* ---------- Background + hero ---------- */

@@ -9,7 +9,7 @@ export default {
   // Row 2
   "d.parents": "Perbelanjaan untuk ibu bapa dan datuk nenek :",
   "d.parents.1": "1. Rawatan perubatan, pergigian, keperluan khas dan penjagaan (Keadaan kesihatan disahkan oleh pengamal perubatan)",
-  "d.parents.2": "2. Pemeriksaan perubatan penuh (Terhad RM1,000)",
+  "d.parents.2": "2. Pemeriksaan perubatan penuh",
   // Row 3
   "d.equip": "Peralatan sokongan asas untuk kegunaan sendiri, suami / isteri, anak atau ibu bapa yang kurang upaya",
   // Row 4
@@ -18,7 +18,7 @@ export default {
   "d.eduFees": "Yuran pengajian (Sendiri):",
   "d.eduFees.1": "1. Peringkat selain sarjana atau doktor falsafah – Bidang undang-undang, perakaunan, kewangan Islam, teknikal, vokasional, industri, saintifik atau teknologi;",
   "d.eduFees.2": "2. Peringkat sarjana atau doktor falsafah – Sebarang bidang atau kursus pengajian",
-  "d.eduFees.3": "3. Kursus peningkatan kemahiran atau kemajuan diri (Terhad RM2,000)",
+  "d.eduFees.3": "3. Kursus peningkatan kemahiran atau kemajuan diri",
   // Row 6
   "d.med6": "Perbelanjaan perubatan bagi:",
   "d.med6.1": "1. Penyakit serius ke atas diri sendiri, suami / isteri atau anak",

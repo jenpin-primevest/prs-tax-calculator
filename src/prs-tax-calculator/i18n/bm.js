@@ -17,7 +17,7 @@ export default {
   "rl.ci": "Pendapatan bercukai",
   "rl.total": "Jumlah pelepasan",
   "rl.details": "Lihat butiran",
-  "rl.max": "maks RM{v}",
+  "rl.max": "Had: RM{v}",
   "rl.noCap": "tiada had",
   "rl.automatic": "Automatik",
   "rl.reset": "Kosongkan semua",
@@ -40,7 +40,7 @@ export default {
   // Result card
   "tab.save": "Penjimatan cukai",
   "tab.tax": "Cukai saya",
-  "r.eyebrow": "RM{prs} dalam PRS",
+  "r.eyebrow": "RM{prs} caruman PRS",
   "r.bigSub": "penjimatan cukai",
   "r.costLine": "Kos bersih anda selepas pelepasan cukai hanya <strong>RM{n}</strong>.",
   "r.costZero": "Seluruh RM{p} masuk ke simpanan persaraan anda.",

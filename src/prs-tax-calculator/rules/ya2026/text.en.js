@@ -9,7 +9,7 @@ export default {
   // Row 2
   "d.parents": "Expenses for parents and grandparents:",
   "d.parents.1": "1. Medical treatment, dental treatment, special needs and carer expenses (Medical condition certified by medical practitioner)",
-  "d.parents.2": "2. Complete medical examination (Restricted to RM1,000)",
+  "d.parents.2": "2. Complete medical examination",
   // Row 3
   "d.equip": "Purchase of basic supporting equipment for disabled self, spouse, child or parent",
   // Row 4
@@ -18,7 +18,7 @@ export default {
   "d.eduFees": "Education fees (Self):",
   "d.eduFees.1": "1. Other than a degree at masters or doctorate level – Course of study in law, accounting, islamic financing, tehcnical, vocational, industrial, scientific or technology",
   "d.eduFees.2": "2. Degree at masters or doctorate level – Any course of study",
-  "d.eduFees.3": "3. Course of study undertaken for the purpose of upskilling or self-enhancement (Restricted to RM2,000)",
+  "d.eduFees.3": "3. Course of study undertaken for the purpose of upskilling or self-enhancement",
   // Row 6
   "d.med6": "Medical expenses on:",
   "d.med6.1": "1. Serious diseases for self, spouse or child",
