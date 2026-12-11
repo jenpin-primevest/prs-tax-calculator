@@ -40,8 +40,8 @@ export default {
   // Result card
   "tab.save": "Penjimatan cukai",
   "tab.tax": "Cukai saya",
-  "r.eyebrow": "Carum RM{prs} dalam PRS dan bayar",
-  "r.bigSub": "kurang cukai",
+  "r.eyebrow": "RM{prs} dalam PRS",
+  "r.bigSub": "penjimatan cukai",
   "r.costLine": "Kos bersih anda selepas pelepasan cukai hanya <strong>RM{n}</strong>.",
   "r.costZero": "Seluruh RM{p} masuk ke simpanan persaraan anda.",
   "r.noPrs": "Masukkan jumlah PRS dalam pelepasan cukai untuk melihat penjimatan.",

@@ -42,7 +42,7 @@ describe("interface text", () => {
 
   it("fills {prs} and {ya} from the ruleset", () => {
     const t = createTranslator("en", rules);
-    expect(t("r.eyebrow")).toBe("Contribute RM3,000 in PRS and pay");
+    expect(t("r.eyebrow")).toBe("RM3,000 in PRS");
     expect(t("tv.foot")).toContain("YA " + rules.yearOfAssessment);
     expect(Object.values(UI_TEXT.en).join(" ")).not.toMatch(/RM3,000|2025|2026/);   // no hard-coded year or PRS limit
   });

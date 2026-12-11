@@ -4,7 +4,7 @@ import { bandLabel, fmt, pct, rm } from "../../utils/format.js";
 import { domId } from "../../utils/ids.js";
 import { Icon } from "../ui/Icon.jsx";
 
-/** "Tax savings" tab: how much less tax PRS means, and the net cost. */
+/** "Tax savings" tab: the tax PRS saves, and the net cost. */
 export function SavingView({ result, hidden }) {
   const { t, rules } = useCalculator();
   const { relief, base, idx, rate, prs, saving, without } = result;

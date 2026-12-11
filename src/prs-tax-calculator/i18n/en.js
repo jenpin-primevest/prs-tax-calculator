@@ -40,8 +40,8 @@ export default {
   // Result card
   "tab.save": "Tax savings",
   "tab.tax": "My tax",
-  "r.eyebrow": "Contribute RM{prs} in PRS and pay",
-  "r.bigSub": "less tax",
+  "r.eyebrow": "RM{prs} in PRS",
+  "r.bigSub": "in tax savings",
   "r.costLine": "Your net cost after tax relief is only <strong>RM{n}</strong>.",
   "r.costZero": "The full RM{p} goes into your retirement savings.",
   "r.noPrs": "Enter a PRS amount in your tax reliefs to see your tax savings.",
